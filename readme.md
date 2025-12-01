@@ -12,4 +12,6 @@ git checkout -b <name>          #create branch
 git status                      #im lost
 git log
 git reset --hard <commit_id>    #go back in time
+git merge <branch>              #merge branch into current
+git tag -A "<ver>" -m "<desc>"
 '''
